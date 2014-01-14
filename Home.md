@@ -1,1 +1,3 @@
+[如何使用 GitHub ，工作流程，以及为什么要这么麻烦](https://github.com/GuokrUnion/Cache/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8-GitHub-%EF%BC%8C%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B%EF%BC%8C%E4%BB%A5%E5%8F%8A%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E8%BF%99%E4%B9%88%E9%BA%BB%E7%83%A6)
+
 [一些在果壳看到的项目](https://github.com/GuokrUnion/Cache/wiki/%E4%B8%80%E4%BA%9B%E5%9C%A8%E6%9E%9C%E5%A3%B3%E7%9C%8B%E5%88%B0%E7%9A%84%E9%A1%B9%E7%9B%AE)
